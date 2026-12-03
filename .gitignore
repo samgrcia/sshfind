@@ -16,3 +16,4 @@ poetry.lock
 
 # editors
 .DS_Store
+docs/demo.cast
